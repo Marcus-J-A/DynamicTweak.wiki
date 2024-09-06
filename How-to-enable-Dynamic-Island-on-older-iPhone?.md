@@ -23,7 +23,7 @@ Open your plist file and edit the resolution value to your iPhone's supported va
 Open MisakaX or Nugget Python and apply the plist without enabling anything
 
 ## 2
-<img src="https://cdn.discordapp.com/attachments/1223700499203751966/1281601985216516176/IMG_6308.png?ex=66dc505c&is=66dafedc&hm=6d41df0360176ac0e819c8c1ade3418bc282fb93f2a669eb8cc345b7cdbc4a73&" width="200" height="500">
+<img src="https://cdn.discordapp.com/attachments/1223700499203751966/1281601985216516176/IMG_6308.png?ex=66dc505c&is=66dafedc&hm=6d41df0360176ac0e819c8c1ade3418bc282fb93f2a669eb8cc345b7cdbc4a73&" width="200" height="400">
 
 
 Add display zoomed and your finished.
